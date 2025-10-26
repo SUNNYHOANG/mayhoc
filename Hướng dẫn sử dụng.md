@@ -34,13 +34,3 @@
 
     streamlit run main.py
 
-# Cách 2: Sử dụng Google Colab
-## Bước 1: Truy cập liên kết
-    https://colab.research.google.com/drive/1nWzEzuLkaGNWsgkCdPPV_HOP4W-Xx7MX?usp=sharing
-
-## Bước 2: Thực thi lần lượt các khối lệnh
-    Khi thực thi hoàn tất khối lệnh thứ 2 hệ thống sẽ trả về URL
-
-    Streamlit app is live at: URL 
-
-    Truy cập URL để sử dụng hệ thống
